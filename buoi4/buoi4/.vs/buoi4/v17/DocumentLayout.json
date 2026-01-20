@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Kiemthu\\buoi4\\buoi4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2F40520-EF84-4770-ABBE-13CED6916309}|bai1.Tests\\bai1.Tests.csproj|d:\\kiemthu\\buoi4\\buoi4\\bai1.tests\\powertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2F40520-EF84-4770-ABBE-13CED6916309}|bai1.Tests\\bai1.Tests.csproj|solutionrelative:bai1.tests\\powertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45CA4EC0-AD46-4F5B-922E-804FA242F912}|bai1\\bai1.csproj|d:\\kiemthu\\buoi4\\buoi4\\bai1\\mathutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45CA4EC0-AD46-4F5B-922E-804FA242F912}|bai1\\bai1.csproj|solutionrelative:bai1\\mathutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBEE8310-93E1-4272-AF40-A3592719FA57}|bai2.Tests\\bai2.Tests.csproj|d:\\kiemthu\\buoi4\\buoi4\\bai2.tests\\polynomialtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBEE8310-93E1-4272-AF40-A3592719FA57}|bai2.Tests\\bai2.Tests.csproj|solutionrelative:bai2.tests\\polynomialtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40C7C6C0-1F66-43B5-9D81-5EB9BEE58816}|bai2\\bai2.csproj|d:\\kiemthu\\buoi4\\buoi4\\bai2\\polynomial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40C7C6C0-1F66-43B5-9D81-5EB9BEE58816}|bai2\\bai2.csproj|solutionrelative:bai2\\polynomial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7822BB-4500-4C1A-9783-1C95C8270916}|bai4.Tests\\bai4.Tests.csproj|d:\\kiemthu\\buoi4\\buoi4\\bai4.tests\\hinhchunhattests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD7822BB-4500-4C1A-9783-1C95C8270916}|bai4.Tests\\bai4.Tests.csproj|solutionrelative:bai4.tests\\hinhchunhattests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD7822BB-4500-4C1A-9783-1C95C8270916}|bai4.Tests\\bai4.Tests.csproj|d:\\kiemthu\\buoi4\\buoi4\\bai4.tests\\bai4.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BD7822BB-4500-4C1A-9783-1C95C8270916}|bai4.Tests\\bai4.Tests.csproj|solutionrelative:bai4.tests\\bai4.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84B84E69-1B34-4DC7-B1D1-5C303AD4652B}|bai4\\bai4.csproj|D:\\Kiemthu\\buoi4\\buoi4\\bai4\\hinhchunhat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84B84E69-1B34-4DC7-B1D1-5C303AD4652B}|bai4\\bai4.csproj|solutionrelative:bai4\\hinhchunhat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84B84E69-1B34-4DC7-B1D1-5C303AD4652B}|bai4\\bai4.csproj|D:\\Kiemthu\\buoi4\\buoi4\\bai4\\diem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84B84E69-1B34-4DC7-B1D1-5C303AD4652B}|bai4\\bai4.csproj|solutionrelative:bai4\\diem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B7DAECC-5C8B-45C5-AE30-BFF7BBEFE8C0}|bai3.Tests\\bai3.Tests.csproj|d:\\kiemthu\\buoi4\\buoi4\\bai3.tests\\radixtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B7DAECC-5C8B-45C5-AE30-BFF7BBEFE8C0}|bai3.Tests\\bai3.Tests.csproj|solutionrelative:bai3.tests\\radixtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FE26096-97B1-4D4E-BD6C-8348A9FE79C2}|bai3\\bai3.csproj|D:\\Kiemthu\\buoi4\\buoi4\\bai3\\radix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FE26096-97B1-4D4E-BD6C-8348A9FE79C2}|bai3\\bai3.csproj|solutionrelative:bai3\\radix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PowerTests.cs",
+              "DocumentMoniker": "D:\\Kiemthu\\buoi4\\buoi4\\bai1.Tests\\PowerTests.cs",
+              "RelativeDocumentMoniker": "bai1.Tests\\PowerTests.cs",
+              "ToolTip": "D:\\Kiemthu\\buoi4\\buoi4\\bai1.Tests\\PowerTests.cs",
+              "RelativeToolTip": "bai1.Tests\\PowerTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:31:43.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MathUtils.cs",
+              "DocumentMoniker": "D:\\Kiemthu\\buoi4\\buoi4\\bai1\\MathUtils.cs",
+              "RelativeDocumentMoniker": "bai1\\MathUtils.cs",
+              "ToolTip": "D:\\Kiemthu\\buoi4\\buoi4\\bai1\\MathUtils.cs",
+              "RelativeToolTip": "bai1\\MathUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:30:38.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PolynomialTests.cs",
+              "DocumentMoniker": "D:\\Kiemthu\\buoi4\\buoi4\\bai2.Tests\\PolynomialTests.cs",
+              "RelativeDocumentMoniker": "bai2.Tests\\PolynomialTests.cs",
+              "ToolTip": "D:\\Kiemthu\\buoi4\\buoi4\\bai2.Tests\\PolynomialTests.cs",
+              "RelativeToolTip": "bai2.Tests\\PolynomialTests.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:25:30.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Polynomial.cs",
+              "DocumentMoniker": "D:\\Kiemthu\\buoi4\\buoi4\\bai2\\Polynomial.cs",
+              "RelativeDocumentMoniker": "bai2\\Polynomial.cs",
+              "ToolTip": "D:\\Kiemthu\\buoi4\\buoi4\\bai2\\Polynomial.cs",
+              "RelativeToolTip": "bai2\\Polynomial.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwBkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:23:08.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HinhChuNhatTests.cs",
+              "DocumentMoniker": "D:\\Kiemthu\\buoi4\\buoi4\\bai4.Tests\\HinhChuNhatTests.cs",
+              "RelativeDocumentMoniker": "bai4.Tests\\HinhChuNhatTests.cs",
+              "ToolTip": "D:\\Kiemthu\\buoi4\\buoi4\\bai4.Tests\\HinhChuNhatTests.cs",
+              "RelativeToolTip": "bai4.Tests\\HinhChuNhatTests.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAA2wC8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:05:32.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "bai4.Tests.csproj",
+              "DocumentMoniker": "D:\\Kiemthu\\buoi4\\buoi4\\bai4.Tests\\bai4.Tests.csproj",
+              "RelativeDocumentMoniker": "bai4.Tests\\bai4.Tests.csproj",
+              "ToolTip": "D:\\Kiemthu\\buoi4\\buoi4\\bai4.Tests\\bai4.Tests.csproj",
+              "RelativeToolTip": "bai4.Tests\\bai4.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-20T08:05:28.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HinhChuNhat.cs",
+              "DocumentMoniker": "D:\\Kiemthu\\buoi4\\buoi4\\bai4\\HinhChuNhat.cs",
+              "RelativeDocumentMoniker": "bai4\\HinhChuNhat.cs",
+              "ToolTip": "D:\\Kiemthu\\buoi4\\buoi4\\bai4\\HinhChuNhat.cs",
+              "RelativeToolTip": "bai4\\HinhChuNhat.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA4wCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:05:12.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Diem.cs",
+              "DocumentMoniker": "D:\\Kiemthu\\buoi4\\buoi4\\bai4\\Diem.cs",
+              "RelativeDocumentMoniker": "bai4\\Diem.cs",
+              "ToolTip": "D:\\Kiemthu\\buoi4\\buoi4\\bai4\\Diem.cs",
+              "RelativeToolTip": "bai4\\Diem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:04:46.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RadixTests.cs",
+              "DocumentMoniker": "D:\\Kiemthu\\buoi4\\buoi4\\bai3.Tests\\RadixTests.cs",
+              "RelativeDocumentMoniker": "bai3.Tests\\RadixTests.cs",
+              "ToolTip": "D:\\Kiemthu\\buoi4\\buoi4\\bai3.Tests\\RadixTests.cs",
+              "RelativeToolTip": "bai3.Tests\\RadixTests.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAUwDEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:04:10.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Radix.cs",
+              "DocumentMoniker": "D:\\Kiemthu\\buoi4\\buoi4\\bai3\\Radix.cs",
+              "RelativeDocumentMoniker": "bai3\\Radix.cs",
+              "ToolTip": "D:\\Kiemthu\\buoi4\\buoi4\\bai3\\Radix.cs",
+              "RelativeToolTip": "bai3\\Radix.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:03:36.583Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

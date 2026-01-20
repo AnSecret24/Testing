@@ -1,0 +1,43 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace bai3
+{
+    public class Radix
+    {
+        private readonly int number;
+
+        public Radix(int number)
+        {
+            if (number < 0)
+                throw new ArgumentException("Incorrect Value");
+            this.number = number;
+        }
+
+        public string ConvertDecimalToAnother(int radix = 2)
+        {
+            if (radix < 2 || radix > 16)
+                throw new ArgumentException("Invalid Radix");
+
+            int n = number;
+            List<string> result = new List<string>();
+
+            while (n > 0)
+            {
+                int value = n % radix;
+                if (value < 10)
+                    result.Add(value.ToString());
+                else
+                    result.Add(((char)('A' + value - 10)).ToString());
+
+                n /= radix;
+            }
+
+            result.Reverse();
+            return string.Join("", result);
+        }
+    }
+}

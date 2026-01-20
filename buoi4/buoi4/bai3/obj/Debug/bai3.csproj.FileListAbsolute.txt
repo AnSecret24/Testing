@@ -1,0 +1,6 @@
+D:\Kiemthu\buoi4\buoi4\bai3\bin\Debug\bai3.dll
+D:\Kiemthu\buoi4\buoi4\bai3\bin\Debug\bai3.pdb
+D:\Kiemthu\buoi4\buoi4\bai3\obj\Debug\bai3.csproj.AssemblyReference.cache
+D:\Kiemthu\buoi4\buoi4\bai3\obj\Debug\bai3.csproj.CoreCompileInputs.cache
+D:\Kiemthu\buoi4\buoi4\bai3\obj\Debug\bai3.dll
+D:\Kiemthu\buoi4\buoi4\bai3\obj\Debug\bai3.pdb
